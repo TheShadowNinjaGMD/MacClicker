@@ -12,11 +12,41 @@
 
 Completely made in ``` Swift & SwiftUI ```
 
+<!-- features:begin -->
+## Key Features
+
+- **Mouse auto-clicker**: Repeated left, right or middle clicks at the pointer position.
+- **Key repeater**: Repeat a single key or one of 44 system keys (Space, Enter, arrows, keypad, F1–F20), with optional modifiers.
+- **1–500 clicks per second**: Whole-number rate; default 12.
+- **Humanised timing**: Gaussian jitter on the interval (strength 0–1, default 0.18) so clicks are not perfectly even.
+- **Press duration**: Choose how long each click or key stays down, from 1 ms to 1 s.
+- **Global hotkeys**: Control + Option + Space starts/stops; Control + Option + Escape is an emergency stop. Both can be re-recorded.
+- **Safety limits**: Stop after a set number of clicks or a set time, and automatically when the pointer reaches the screen edge.
+- **Presets**: Save, rename and switch named presets; ships with a "Balanced Tap" preset.
+- **Lock to an app**: Stops automatically when the chosen app is no longer the front window.
+- **Alternating macro**: Alternate left and right clicks, or interleave an Enter press for keyboard targets.
+- **Menu bar status**: Shows whether it is running; closing the window keeps it in the menu bar.
+- **Guided setup**: A first-run helper walks you through granting Accessibility access.
+
+### Requirements
+
+Needs the **Accessibility** permission to send clicks and key presses; the first-run helper walks you through it.
+<!-- features:end -->
+
 ## Tech Stack
 
 - Swift (Xcode)
 
 ## Installation
+
+<!-- brew:begin -->
+### Homebrew
+
+```bash
+brew tap theshadowninjagmd/tap
+brew install --cask macclicker
+```
+<!-- brew:end -->
 
 ### Build from source
 
